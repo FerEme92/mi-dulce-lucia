@@ -1,0 +1,67 @@
+@media (min-width: 768px) {
+    .container_grid {
+    grid-template-columns: repeat(2, 1fr);
+}
+}
+
+@media (min-width: 1024px) {
+    .container_grid {
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-areas: 
+    "box1 box2 box3 box4"
+    "box5 box6 box7 box8"
+    ;
+}
+.box1{grid-area: box1;}
+.box2{grid-area: box2;}
+.box3{grid-area: box3;}
+.box4{grid-area: box4;}
+.box5{grid-area: box5;}
+.box6{grid-area: box6;}
+.box7{grid-area: box7;}
+.box8{grid-area: box8;}
+.box1,.box2,.box3,.box4,.box5,.box6,
+.box7, .box8 {
+    overflow: hidden;
+    display: flex;
+    justify-content: start;
+}
+}
+
+
+
+@media (min-width: 1024px) {
+    .tortas {
+    flex-wrap: nowrap;
+}
+}
+
+@media (min-width: 1024px) {
+    .Nosotros {
+    padding-left: 20%;
+    padding-right: 20%;
+}
+}
+
+@media (min-width: 768px) {
+    header {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    grid-template-areas: "logo .  botonera";
+    align-items: center;
+    padding: 20px;
+}
+.headerGrid {
+    grid-area: logo;
+}
+
+.btnGrid {
+    grid-area: botonera;
+}
+
+}
+
+
+
+
+

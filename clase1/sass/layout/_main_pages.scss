@@ -1,0 +1,45 @@
+
+@use '../utilities/variables' as *;
+
+
+/*Paginas css  -------/*/
+.pages_tortas, h2{
+    margin-top: 2%;
+}
+.img_torta{
+    display:flex;
+    justify-content: center;
+}
+.img_torta img{
+    width: 230px;
+    height: 230px;
+    border-radius: $radius-img;
+    object-fit: cover; 
+}
+.descripcion_torta{
+    font-family: "Playfair Display", serif;
+    display: flex;
+    justify-content: center;
+    padding-top: 5%;
+    padding-left: 10%;
+    padding-right: 20%;
+}
+
+.buton_torta{
+    padding-bottom: 5%;
+}
+
+.historia{
+    width: 230px;
+    height: 230px;
+    border-radius: $radius-img;
+    object-fit: cover; 
+    display: flex;
+}
+
+/*pag chesscake-----------------*/
+
+.img_page{
+    
+}
+
